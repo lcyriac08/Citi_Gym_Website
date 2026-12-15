@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citi Gym - Activities</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="site-header">
+
+        <div class="logo">
+            <img src="images/citi_gym_logo.png" alt="Citi Gym Logo">
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="activities.html">ACTIVITIES</a>
+            <a href="training.html">TRAINING</a>
+            <a href="news_and_events.html">NEWS AND EVENTS</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+
+        <section class="activities-heading">
+
+            <h1>Activities</h1>
+
+            <p>Browse our gym classes and activities.</p>
+
+        </section>
+
+        <!-- Activity Filters -->
+
+        <section class="activity-filters">
+
+            <h2>Find an Activity</h2>
+
+            <div class="filter-options">
+
+                <div>
+                    <label for="categoryFilter">Category:</label>
+
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="cardio">Cardio</option>
+                        <option value="strength">Strength</option>
+                        <option value="flexibility">Flexibility</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="durationFilter">Duration:</label>
+
+                    <select id="durationFilter">
+                        <option value="all">All Durations</option>
+                        <option value="30">30 Minutes</option>
+                        <option value="45">45 Minutes</option>
+                        <option value="60">60 Minutes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="difficultyFilter">Difficulty:</label>
+
+                    <select id="difficultyFilter">
+                        <option value="all">All Levels</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <button type="button" id="resetFilters">
+                    Reset Filters
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Activity Cards -->
+
+        <section class="activity-layout">
+
+            <!-- HIIT -->
+
+            <div class="activity-card activity activity-hiit"
+                 data-category="cardio"
+                 data-duration="45"
+                 data-difficulty="intermediate">
+
+                <img src="images/hiit.jpg"
+                     alt="HIIT training session">
+
+                <h2>HIIT Training</h2>
+
+                <p>
+                    High Intensity Interval Training uses
+                    different exercises to improve fitness.
+                </p>
+
+                <p>Duration: 45 minutes</p>
+
+                <p>Difficulty: Intermediate</p>
+
+            </div>
+
+            <!-- Indoor Cycling -->
+
+            <div class="activity-card activity activity-cycling"
+                 data-category="cardio"
+                 data-duration="60"
+                 data-difficulty="beginner">
+
+                <img src="images/cycling.jpg"
+                     alt="Indoor cycling class">
+
+                <h2>Indoor Cycling</h2>
+
+                <p>
+                    Indoor cycling is a group exercise
+                    which uses exercise bikes.
+                </p>
+
+                <p>Duration: 60 minutes</p>
+
+                <p>Difficulty: Beginner</p>
+
+            </div>
+
+            <!-- Strength Training -->
+
+            <div class="activity-card activity activity-strength"
+                 data-category="strength"
+                 data-duration="45"
+                 data-difficulty="advanced">
+
+                <img src="images/strength.jpg"
+                     alt="Strength training equipment">
+
+                <h2>Strength and Fitness</h2>
+
+                <p>
+                    Strength training uses weights and
+                    resistance equipment to develop fitness.
+                </p>
+
+                <p>Duration: 45 minutes</p>
+
+                <p>Difficulty: Advanced</p>
+
+            </div>
+
+            <!-- Yoga and Pilates -->
+
+            <div class="activity-card activity activity-yoga"
+                 data-category="flexibility"
+                 data-duration="30"
+                 data-difficulty="beginner">
+
+                <img src="images/yoga.jpg"
+                     alt="Yoga exercise class">
+
+                <h2>Yoga / Pilates</h2>
+
+                <p>
+                    Yoga and Pilates include movement,
+                    balance and flexibility exercises.
+                </p>
+
+                <p>Duration: 30 minutes</p>
+
+                <p>Difficulty: Beginner</p>
+
+            </div>
+
+        </section>
+
+        <p id="noResults" hidden>
+            No activities match your selected filters.
+        </p>
+
+        <!-- Independant Weights and Cardio -->
+
+        <section class="independent-training">
+
+            <h2>Independent Weights and Cardio</h2>
+
+            <p>
+                Members can also use the gym's weights
+                and cardio equipment independently.
+            </p>
+
+            <a href="contact.html" class="button">
+                View Activities
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="social-links">
+
+            <a href="https://www.instagram.com/"
+               target="_blank" rel="noopener noreferrer">
+                <img src="images/instagram_icon.png" alt="Instagram">
+            </a>
+
+            <a href="https://www.facebook.com/"
+               target="_blank" rel="noopener noreferrer">
+                <img src="images/facebook_icon.png" alt="Facebook">
+            </a>
+
+            <a href="https://x.com/"
+               target="_blank" rel="noopener noreferrer">
+                <img src="images/x_icon.png" alt="X">
+            </a>
+
+            <a href="https://www.tiktok.com/"
+               target="_blank" rel="noopener noreferrer">
+                <img src="images/tiktok_icon.png" alt="TikTok">
+            </a>
+
+        </div>
+
+        <p>Citi Gym - Fitness for Everyone</p>
+
+    </footer>
+
+</body>
+</html>
+

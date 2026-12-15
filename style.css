@@ -1,0 +1,616 @@
+
+/* Citi Gym Main StyleSheet */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behaviour: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+img {
+    display: block;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+    color: #222;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+a {
+    color: #2563a6;
+}
+
+/* Header and navigation (All Pages) */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 12px 5%;
+    background: #fff;
+    border-bottom: 3px solid #2563a6;
+}
+
+.logo img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+    .navigation a {
+        display: inline-block;
+        padding: 10px 13px;
+        color: #fff;
+        background: #2563a6;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: .88rem;
+        font-weight: bold;
+        text-align: center;
+        transition: background-color .2s ease;
+    }
+
+        .navigation a:hover,
+        .navigation a:focus {
+            background: #174575;
+        }
+
+main {
+    width: 100%;
+}
+
+    main > section {
+        padding: 40px 7%;
+    }
+
+        main > section h1,
+        main > section > h2 {
+            margin-top: 0;
+        }
+
+.button,
+.home-membership a {
+    display: inline-block;
+    padding: 11px 20px;
+    margin-top: 10px;
+    color: #fff;
+    background: #2563a6;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    .button:hover,
+    .home-membership a:hover,
+    .button:focus,
+    .home-membership a:focus {
+        background: #174575;
+    }
+
+/* Home page */
+
+.home-banner {
+    padding: 0;
+    background: #eee;
+}
+
+    .home-banner img {
+        width: 100%;
+        height: 390px;
+        object-fit: cover;
+    }
+
+.welcome-section {
+    text-align: center;
+    background: #f3f6f9;
+}
+
+    .welcome-section h1,
+    .activities-heading h1,
+    .training-heading h1,
+    .news-heading h1,
+    .contact-heading h1,
+    .about-intro h1 {
+        color: #2563a6;
+    }
+
+    .welcome-section p,
+    .about-intro p {
+        max-width: 850px;
+        margin: 0 auto;
+    }
+
+.home-summary {
+    padding: 24px;
+    background: #f1f4f7;
+    border-top: 5px solid #2563a6;
+    border-radius: 5px;
+}
+
+    .home-summary h2 {
+        color: #2563a6;
+    }
+
+    .home-summary a {
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        .home-summary a:hover {
+            text-decoration: underline;
+        }
+
+.home-membership {
+    text-align: center;
+    background: #e8f0f8;
+}
+
+    .home-membership p {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+/* About page */
+
+.about-intro,
+.activities-heading,
+.training-heading,
+.news-heading,
+.contact-heading {
+    text-align: center;
+    background: #f3f6f9;
+}
+
+.about-background {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-photo img {
+    width: 100%;
+    min-height: 280px;
+    max-height: 390px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-information h2,
+.about-facilities-section h2,
+.about-safe-and-inclusive-environment-section h2 {
+    color: #2563a6;
+}
+
+.about-facilities-section {
+    background: #f1f4f7;
+}
+
+    .about-facilities-section ul,
+    .membership-section ul {
+        padding-left: 24px;
+    }
+
+/* Activities and filters */
+
+.activity-filters,
+.independent-training,
+.trainers-section,
+.membership-section {
+    background: #e8f0f8;
+}
+
+    .activity-filters h2,
+    .independent-training h2,
+    .training-video h2,
+    .training-programmes h2,
+    .trainers-section h2,
+    .training-booking h2,
+    .membership-section h2,
+    .testimonials-section h2,
+    .news-main-section > h2,
+    .contact-details h2,
+    .contact-map h2,
+    .contact-enquiry h2 {
+        color: #2563a6;
+    }
+
+.filter-options {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+    .filter-options label {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-weight: bold;
+    }
+
+    .filter-options select {
+        min-width: 165px;
+    }
+
+.activity-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.activity-card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    align-items: center;
+    gap: 25px;
+    width: 85%;
+    padding: 22px;
+    background: #f1f4f7;
+    border-radius: 5px;
+    border-left: 5px solid #2563a6;
+}
+
+    .activity-card:nth-child(even) {
+        align-self: flex-end;
+        grid-template-columns: 1fr 280px;
+        border-left: 0;
+        border-right: 5px solid #2563a6;
+    }
+
+        .activity-card:nth-child(even) img {
+            grid-column: 2;
+            grid-row: 1;
+        }
+
+        .activity-card:nth-child(even) .activity-information {
+            grid-column: 1;
+            grid-row: 1;
+        }
+
+    .activity-card img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    .activity-card h2 {
+        color: #2563a6;
+    }
+
+    .activity-card[hidden] {
+        display: none;
+    }
+
+#noResults {
+    padding: 15px;
+    color: #8a2525;
+    background: #fff0f0;
+    border-radius: 4px;
+}
+
+/* Training page */
+
+.training-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 30px;
+}
+
+.training-video,
+.training-programmes {
+    padding: 22px;
+    background: #f1f4f7;
+    border-radius: 5px;
+}
+
+    .training-video video,
+    .training-programmes video {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        border-radius: 4px;
+    }
+
+.trainer-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.trainer1-card,
+.trainer2-card,
+.trainer-card {
+    padding: 22px;
+    background: #fff;
+    border-top: 5px solid #2563a6;
+    border-radius: 5px;
+}
+
+    .trainer1-card h3,
+    .trainer2-card h3,
+    .trainer-card h3 {
+        color: #2563a6;
+    }
+
+.training-booking,
+.contact-enquiry {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+    .training-booking form,
+    #contactForm {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+        .training-booking label,
+        #contactForm label {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        .training-booking button,
+        #contactForm button {
+            width: fit-content;
+            margin-top: 15px;
+            padding: 12px 22px;
+            color: #fff;
+            background: #2563a6;
+            border: 0;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            .training-booking button:hover,
+            #contactForm button:hover {
+                background: #174575;
+            }
+
+#bookingResult,
+#contactResult {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 4px;
+}
+
+/* News and events page */
+
+.news-item {
+    margin: 18px 0;
+    padding: 18px 22px;
+    background: #f1f4f7;
+    border-left: 5px solid #2563a6;
+    border-radius: 4px;
+}
+
+    .news-item h3 {
+        margin-top: 0;
+    }
+
+.testimonial {
+    margin: 18px 0;
+    padding: 18px 22px;
+    background: #f1f4f7;
+    border-radius: 5px;
+}
+
+/* Contact page */
+
+.contact-information {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    align-items: start;
+    gap: 30px;
+}
+
+.contact-details,
+.contact-map {
+    padding: 22px;
+    background: #f1f4f7;
+    border-radius: 5px;
+}
+
+    .contact-details a {
+        text-decoration: none;
+    }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+
+    .contact-map iframe {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        border: 0;
+        border-radius: 4px;
+    }
+
+/* Form controls */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    color: #333;
+    background: #fff;
+    border: 1px solid #b8c2cc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid #2563a6;
+        outline-offset: 1px;
+    }
+
+/* Shared footer */
+
+.site-footer {
+    padding: 25px 5%;
+    color: #fff;
+    background: #20364d;
+    text-align: center;
+}
+
+    .site-footer p {
+        margin: 12px 0 0;
+    }
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+    .social-links a {
+        display: inline-block;
+    }
+
+    .social-links img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+
+/* Responsive layouts (For Mobile) */
+
+@media (max-width: 900px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .about-background,
+    .contact-information,
+    .training-content {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card,
+    .activity-card:nth-child(even) {
+        width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    main > section {
+        padding: 28px 5%;
+    }
+
+    .logo img {
+        width: 130px;
+        height: 130px;
+        object-fit: contain;
+    }
+
+    .navigation {
+        width: 100%;
+        gap: 6px;
+    }
+
+        .navigation a {
+            flex: 1 1 125px;
+            padding: 9px 7px;
+            font-size: .8rem;
+        }
+
+    .home-banner img {
+        height: 230px;
+    }
+
+    .home-features,
+    .trainer-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card,
+    .activity-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        border-left: 5px solid #2563a6;
+        border-right: 0;
+    }
+
+        .activity-card:nth-child(even) img,
+        .activity-card:nth-child(even) .activity-information {
+            grid-column: auto;
+            grid-row: auto;
+        }
+
+        .activity-card img {
+            height: 210px;
+        }
+
+    .filter-options {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+        .filter-options label,
+        .filter-options select {
+            width: 100%;
+        }
+
+    .social-links {
+        gap: 16px;
+    }
+}
